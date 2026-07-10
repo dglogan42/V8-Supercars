@@ -1,15 +1,16 @@
 {
   "season": 2026,
+  "note": "Fictional drivers for parody commentary — not real competitors",
   "drivers": [
-    {"name": "Broc Feeney", "number": 88, "team": "Red Bull Ampol Racing", "car": "Chevrolet Camaro"},
-    {"name": "Will Brown", "number": 888, "team": "Red Bull Ampol Racing", "car": "Chevrolet Camaro"},
-    {"name": "Cam Waters", "number": 6, "team": "Monster Castrol Racing", "car": "Ford Mustang GT"},
-    {"name": "Matthew Payne", "number": 19, "team": "Penrite Racing", "car": "Ford Mustang GT"},
-    {"name": "Brodie Kostecki", "number": 17, "team": "Shell V-Power Racing Team", "car": "Ford Mustang GT"},
-    {"name": "Kai Allen", "number": 26, "team": "Penrite Racing", "car": "Ford Mustang GT"},
-    {"name": "Chaz Mostert", "number": 25, "team": "Mobil1 Optus Racing", "car": "Toyota GR Supra"},
-    {"name": "Anton De Pasquale", "number": 11, "team": "Shell V-Power Racing Team", "car": "Ford Mustang GT"},
-    {"name": "Thomas Randle", "number": 55, "team": "Monster Castrol Racing", "car": "Ford Mustang GT"},
-    {"name": "David Reynolds", "number": 20, "team": "Tradie Beer Racing", "car": "Chevrolet Camaro"}
+    {"name": "Brick Feeney", "number": 88, "team": "Energy Drink Racing", "car": "Generic Coupe"},
+    {"name": "Will Brownie", "number": 888, "team": "Energy Drink Racing", "car": "Generic Coupe"},
+    {"name": "Cam Waterslide", "number": 6, "team": "Monster Mash Motors", "car": "Generic Coupe"},
+    {"name": "Matt Payne-Day", "number": 19, "team": "Oil Slick Outfit", "car": "Generic Coupe"},
+    {"name": "Brodie Cost-a-cheeky", "number": 17, "team": "Servo Shock Squad", "car": "Generic Coupe"},
+    {"name": "Kai Allen-wrench", "number": 26, "team": "Oil Slick Outfit", "car": "Generic Coupe"},
+    {"name": "Chaz Mozzarella", "number": 25, "team": "Green Machine Gang", "car": "Generic Coupe"},
+    {"name": "Anton De Pastry", "number": 11, "team": "Servo Shock Squad", "car": "Generic Coupe"},
+    {"name": "Tom Randlebar", "number": 55, "team": "Monster Mash Motors", "car": "Generic Coupe"},
+    {"name": "Dave Reynolds-wrap", "number": 20, "team": "Tradie Beer Brigade", "car": "Generic Coupe"}
   ]
 }

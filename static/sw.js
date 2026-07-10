@@ -1,5 +1,5 @@
 /* V8 Supercars DAZZA PWA service worker */
-const CACHE = "pwa-v8-dazza-v1";
+const CACHE = "pwa-v8-dazza-v2-unlicensed";
 const ASSETS = [
   "./",
   "./index.html",

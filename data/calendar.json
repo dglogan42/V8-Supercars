@@ -1,66 +1,66 @@
 {
   "season": 2026,
-  "championship": "Repco Supercars Championship",
+  "championship": "V8 Tin-Top Fan Series (parody)",
   "events": [
     {
       "id": "adelaide-500-2026",
-      "name": "VALO Adelaide 500",
+      "name": "Street Fight Opener",
       "round": 1,
-      "venue": "Adelaide Street Circuit",
+      "venue": "Southern Street Circuit (fan)",
       "dates": "Feb 2026",
       "status": "complete",
       "sessions": ["Practice", "Qualifying", "Race 1", "Race 2"],
-      "broadcast": ["Kayo Sports", "Foxtel"],
+      "broadcast": ["Local rebroadcast", "Clip Studio"],
       "headline": "Street fight season opener",
-      "image": "assets/088-Feeney-EV06-26-MH7_6640.jpg"
+      "image": "assets/event-street.jpg"
     },
     {
       "id": "darwin-2026",
-      "name": "betr Darwin Triple Crown",
+      "name": "Tropical Triple",
       "round": 6,
-      "venue": "Hidden Valley Raceway, Darwin",
+      "venue": "Hidden Valley-style loop (fan)",
       "dates": "Jun 2026",
       "status": "complete",
       "sessions": ["Practice", "Qualifying", "Race 1", "Race 2", "Race 3"],
-      "broadcast": ["Kayo Sports", "Foxtel"],
+      "broadcast": ["Local rebroadcast", "Clip Studio"],
       "headline": "Tropical heat, soft walls, hard racing",
-      "image": "assets/featured_cards_warm_up_lap_9.jpg"
+      "image": "assets/event-tropics.jpg"
     },
     {
       "id": "townsville-500-2026",
-      "name": "NTI Townsville 500",
+      "name": "Tropical Street 500",
       "round": 7,
-      "venue": "Reid Park Street Circuit, Townsville",
+      "venue": "Northern Street Circuit (fan)",
       "dates": "10–12 Jul 2026",
       "status": "live",
       "sessions": ["Practice", "Qualifying", "Race 1", "Race 2"],
-      "broadcast": ["Kayo Sports", "Foxtel", "7plus highlights"],
-      "headline": "Why Townsville is the round of the year (so far)",
-      "image": "assets/prebrief_townsville_2026_HERO_copy.jpg"
+      "broadcast": ["Local rebroadcast", "Clip Studio", "Openrestream"],
+      "headline": "Why this street scrap is the round of the year (so far)",
+      "image": "assets/event-live.jpg"
     },
     {
       "id": "bathurst-1000-2026",
-      "name": "Repco Bathurst 1000",
+      "name": "The Mountain Enduro",
       "round": 11,
-      "venue": "Mount Panorama, Bathurst",
+      "venue": "Mountain Circuit (fan)",
       "dates": "Oct 2026",
       "status": "upcoming",
-      "sessions": ["Practice", "Qualifying", "The Top Ten Shootout", "The Great Race"],
-      "broadcast": ["Kayo Sports", "Foxtel", "7 Network"],
+      "sessions": ["Practice", "Qualifying", "The Top Ten Scrap", "The Great Race"],
+      "broadcast": ["Local rebroadcast", "Clip Studio"],
       "headline": "The mountain is coming — pack the esky",
-      "image": "assets/2026SCR7_TSV_RACE_PROJECT_453.jpg"
+      "image": "assets/event-mountain.jpg"
     },
     {
       "id": "gold-coast-500-2026",
-      "name": "Boost Mobile Gold Coast 500",
+      "name": "Coastal Concrete 500",
       "round": 12,
-      "venue": "Surfers Paradise Street Circuit",
+      "venue": "Surf Street Circuit (fan)",
       "dates": "Oct 2026",
       "status": "upcoming",
       "sessions": ["Practice", "Qualifying", "Race 1", "Race 2"],
-      "broadcast": ["Kayo Sports", "Foxtel", "7plus"],
+      "broadcast": ["Local rebroadcast", "Clip Studio"],
       "headline": "Concrete walls and beach vibes",
-      "image": "assets/006-Waters-EV07-MH7_0034.webp"
+      "image": "assets/event-coast.jpg"
     }
   ]
 }

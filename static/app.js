@@ -68,7 +68,7 @@
       .map(
         (e) => `
       <article class="cal-card ${e.id === state.eventId ? "active" : ""}" data-id="${e.id}">
-        <img src="${e.image || "assets/featured_cards_warm_up_lap_9.jpg"}" alt="" />
+        <img src="${e.image || "assets/event-live.jpg"}" alt="" />
         <div>
           <h3>${e.name}</h3>
           <p>${e.venue}</p>

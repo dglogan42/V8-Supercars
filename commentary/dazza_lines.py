@@ -13,35 +13,27 @@ COMMENTATORS = {
     },
 }
 
-# Driver nickname map (lower key)
+# Fictional driver nickname map (parody grid — not real competitors)
 DRIVER_NICKS = {
-    "broc feeney": ["Feeners", "the kid in the 88", "Broc the rock"],
-    "will brown": ["Browny", "triple-eight Will", "the 888 weapon"],
-    "william brown": ["Browny", "triple-eight Will", "the 888 weapon"],
-    "cam waters": ["Cam the ram", "Monster Cam", "Waters the destroyer"],
-    "cameron waters": ["Cam the ram", "Monster Cam", "Waters the destroyer"],
-    "chaz mostert": ["Chazzy", "Mosty", "the Walkinshaw weapon"],
-    "brodie kostecki": ["Brodge", "Shell shock", "Kostecki the hunter"],
-    "matthew payne": ["Payney", "the Kiwi in 19", "Penrite Payne"],
-    "kai allen": ["Young Kai", "the rookie weapon", "Allen the alien"],
-    "anton de pasquale": ["ADP", "Anton the quiet assassin", "De Pas"],
-    "andre heimgartner": ["Heimers", "the other Kiwi weapon"],
-    "james golding": ["Goldo", "PremiAir Golding"],
-    "thomas randle": ["Trandle", "Tickford Tom"],
-    "david reynolds": ["The Hood", "Reyno"],
-    "nick percat": ["Perc", "Nick the brick"],
-    "mark winterbottom": ["Frosty", "Winterbottom the wise"],
+    "brick feeney": ["Bricky", "the kid in the 88", "Feeners the fanfic"],
+    "will brownie": ["Brownie", "triple-eight chaos", "the 888 weapon"],
+    "cam waterslide": ["Waterslide", "Monster Mash Cam", "Cam the ram"],
+    "matt payne-day": ["Payney", "the oil slick kiwi", "Payne-Day"],
+    "brodie cost-a-cheeky": ["Brodge", "Servo shock", "Cost-a-cheeky"],
+    "kai allen-wrench": ["Young Kai", "Allen-wrench", "the rookie weapon"],
+    "chaz mozzarella": ["Chazzy", "Mozzarella", "the green machine"],
+    "anton de pastry": ["ADP", "De Pastry", "quiet assassin"],
+    "tom randlebar": ["Trandle", "Randlebar", "Tom the tool"],
+    "dave reynolds-wrap": ["The Hood", "Reynolds-wrap", "Reyno"],
 }
 
 TEAM_NICKS = {
-    "red bull ampol": "the energy drink twins",
-    "triple eight": "the big red machine",
-    "tickford": "the blue oval bashers",
-    "penrite": "the oil boys",
-    "shell v-power": "the Shell shockers",
-    "walkinshaw": "the green machine",
-    "premiair": "the PremiAir party",
-    "brad jones": "BJR chaos",
+    "energy drink racing": "the energy drink twins",
+    "monster mash motors": "the mash bashers",
+    "oil slick outfit": "the oil boys",
+    "servo shock squad": "the servo shockers",
+    "green machine gang": "the green machine",
+    "tradie beer brigade": "the tradie party",
 }
 
 GREEN_FLAG = [

@@ -1,38 +1,26 @@
-"""Watch / listen / rebroadcast links for Supercars coverage."""
+"""Watch / listen / rebroadcast links — no broadcaster logos or brand assets."""
 
 BROADCAST = {
     "tv": [
         {
-            "name": "Kayo Sports",
-            "url": "https://kayosports.com.au/sports/motorsport",
-            "region": "AU",
-            "note": "Live Supercars every round",
+            "name": "Local browser (this app)",
+            "url": "/",
+            "region": "local",
+            "note": "DAZZA spoof feed only — original fan content",
         },
         {
-            "name": "Foxtel",
-            "url": "https://www.foxtel.com.au/",
-            "region": "AU",
-            "note": "Fox Sports motorsport channels",
-        },
-        {
-            "name": "7plus",
-            "url": "https://7plus.com.au/",
-            "region": "AU",
-            "note": "Free highlights & select coverage",
-        },
-        {
-            "name": "Supercars.com Live Timing",
-            "url": "https://www.supercars.com/",
+            "name": "Open public motorsport news (generic)",
+            "url": "https://en.wikipedia.org/wiki/Touring_car_racing",
             "region": "INT",
-            "note": "Official news, video, live timing",
+            "note": "Background reading — not an official partner",
         },
     ],
     "radio": [
         {
-            "name": "Race radio (official streams)",
-            "url": "https://www.supercars.com/",
-            "region": "AU",
-            "note": "Team / race radio when available",
+            "name": "DAZZA booth (in-app TTS)",
+            "url": "#",
+            "region": "local",
+            "note": "Speak commentary aloud from the sidebar",
         },
     ],
     "rebroadcast": [

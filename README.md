@@ -1,6 +1,8 @@
 # V8 Supercars · DAZZA
 
-**Bogan commentary PWA** for the **2026 Repco Supercars Championship** — live demo race calls from **Darren “Dazza” McCrackin**, clip sharing via **Sports Clip Studio**, and rebroadcast hooks for **Openrestream / OBS**.
+**Bogan commentary PWA** for a **parody V8 tin-top fan series** — live demo race calls from **Darren “Dazza” McCrackin**, clip sharing via **Sports Clip Studio**, and rebroadcast hooks for **Openrestream / OBS**.
+
+**Media policy:** UI art is **original / unlicensed** (generated fan graphics). No team photos, driver likenesses, or broadcaster logos.
 
 Installable on **iOS**, **Android**, and desktop as a Progressive Web App.
 
@@ -18,7 +20,7 @@ Installable on **iOS**, **Android**, and desktop as a Progressive Web App.
 | **Clip Studio** | Trim lines, download audio, share to social / podcast RSS |
 | **Rebroadcast** | Links to Sports Clip Studio (:8790) + Openrestream (:3847) |
 | **PWA** | Add to Home Screen on iPhone / Android / desktop |
-| **2026 data** | Townsville 500 hero, standings, calendar, trackside assets |
+| **2026 data** | Parody calendar, fictional grid, original trackside art |
 
 ## Quick start
 
@@ -87,12 +89,12 @@ Stay in character as **Dazza McCrackin** for race calls, clip captions, and pit-
 
 ## Usage
 
-1. Pick an **event** (e.g. NTI Townsville 500) and **session**
+1. Pick an **event** (e.g. Tropical Street 500) and **session**
 2. Hit **▶ Start DAZZA**
 3. Toggle **Speak commentary aloud**
 4. Tap **✂️** on any line → Clip Studio modal → download / share
 5. **Call it!** for a full-screen DAZZA burst overlay
-6. Open **Kayo / Foxtel / 7plus** links for real coverage under the spoof feed
+6. Use **Sports Clip Studio / Openrestream** links for local rebroadcast
 
 ## API
 
@@ -142,4 +144,4 @@ MIT — see [LICENSE](LICENSE).
 
 ## Disclaimer
 
-Fan / spoof entertainment app. **Not affiliated with**, endorsed by, or connected to Supercars, Repco, Kayo Sports, Foxtel, 7plus, or any team or driver. Driver and event names are used for parody commentary context only. Images sourced from a local Supercars.com page save for fan UI mockups — replace for any public deployment.
+Fan / spoof entertainment app. **Not affiliated with**, endorsed by, or connected to any real championship, sponsor, broadcaster, team, or driver. Grid names and rounds are **fictional parody**. All gallery/hero/event images are **original unlicensed fan art** generated for this project.

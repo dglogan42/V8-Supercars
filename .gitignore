@@ -59,7 +59,8 @@ temp/
 .coverage
 htmlcov/
 
-# Saved browser dumps (keep assets only if committed intentionally)
-# Uncomment to ignore the full Supercars.com page save:
-# 2026 Repco Supercars Championship _ Supercars.html
-# 2026 Repco Supercars Championship _ Supercars_files/
+# Licensed / third-party page dumps (do not ship)
+2026 Repco Supercars Championship _ Supercars.html
+2026 Repco Supercars Championship _ Supercars_files/
+*_Supercars_files/
+*_Supercars.html

@@ -1,4 +1,4 @@
-"""2026 Supercars events + demo race simulator for DAZZA commentary."""
+"""Parody events + demo race simulator for DAZZA commentary (no licensed media)."""
 
 from __future__ import annotations
 
@@ -19,78 +19,78 @@ def _load_json(name: str, default):
 
 
 DRIVERS_DEFAULT = [
-    {"name": "Broc Feeney", "number": 88, "team": "Red Bull Ampol Racing"},
-    {"name": "Will Brown", "number": 888, "team": "Red Bull Ampol Racing"},
-    {"name": "Cam Waters", "number": 6, "team": "Monster Castrol Racing"},
-    {"name": "Matthew Payne", "number": 19, "team": "Penrite Racing"},
-    {"name": "Brodie Kostecki", "number": 17, "team": "Shell V-Power Racing Team"},
-    {"name": "Kai Allen", "number": 26, "team": "Penrite Racing"},
-    {"name": "Chaz Mostert", "number": 25, "team": "Mobil1 Optus Racing"},
-    {"name": "Anton De Pasquale", "number": 11, "team": "Shell V-Power Racing Team"},
-    {"name": "Thomas Randle", "number": 55, "team": "Monster Castrol Racing"},
-    {"name": "David Reynolds", "number": 20, "team": "Tradie Beer Racing"},
+    {"name": "Brick Feeney", "number": 88, "team": "Energy Drink Racing"},
+    {"name": "Will Brownie", "number": 888, "team": "Energy Drink Racing"},
+    {"name": "Cam Waterslide", "number": 6, "team": "Monster Mash Motors"},
+    {"name": "Matt Payne-Day", "number": 19, "team": "Oil Slick Outfit"},
+    {"name": "Brodie Cost-a-cheeky", "number": 17, "team": "Servo Shock Squad"},
+    {"name": "Kai Allen-wrench", "number": 26, "team": "Oil Slick Outfit"},
+    {"name": "Chaz Mozzarella", "number": 25, "team": "Green Machine Gang"},
+    {"name": "Anton De Pastry", "number": 11, "team": "Servo Shock Squad"},
+    {"name": "Tom Randlebar", "number": 55, "team": "Monster Mash Motors"},
+    {"name": "Dave Reynolds-wrap", "number": 20, "team": "Tradie Beer Brigade"},
 ]
 
 EVENTS_DEFAULT = [
     {
         "id": "townsville-500-2026",
-        "name": "NTI Townsville 500",
+        "name": "Tropical Street 500",
         "round": 7,
-        "venue": "Reid Park Street Circuit, Townsville",
+        "venue": "Northern Street Circuit (fan)",
         "dates": "10–12 Jul 2026",
         "status": "live",
         "sessions": ["Practice", "Qualifying", "Race 1", "Race 2"],
-        "broadcast": ["Kayo Sports", "Foxtel", "7plus highlights"],
-        "headline": "Why Townsville is the round of the year (so far)",
-        "image": "assets/prebrief_townsville_2026_HERO_copy.jpg",
+        "broadcast": ["Local rebroadcast", "Clip Studio"],
+        "headline": "Why this street scrap is the round of the year (so far)",
+        "image": "assets/event-live.jpg",
     },
     {
         "id": "darwin-2026",
-        "name": "betr Darwin Triple Crown",
+        "name": "Tropical Triple",
         "round": 6,
-        "venue": "Hidden Valley Raceway, Darwin",
+        "venue": "Hidden Valley-style loop (fan)",
         "dates": "Jun 2026",
         "status": "complete",
         "sessions": ["Practice", "Qualifying", "Race 1", "Race 2", "Race 3"],
-        "broadcast": ["Kayo Sports", "Foxtel"],
+        "broadcast": ["Local rebroadcast", "Clip Studio"],
         "headline": "Tropical heat, soft walls, hard racing",
-        "image": "assets/featured_cards_warm_up_lap_9.jpg",
+        "image": "assets/event-tropics.jpg",
     },
     {
         "id": "bathurst-1000-2026",
-        "name": "Repco Bathurst 1000",
+        "name": "The Mountain Enduro",
         "round": 11,
-        "venue": "Mount Panorama, Bathurst",
+        "venue": "Mountain Circuit (fan)",
         "dates": "Oct 2026",
         "status": "upcoming",
-        "sessions": ["Practice", "Qualifying", "The Top Ten Shootout", "The Great Race"],
-        "broadcast": ["Kayo Sports", "Foxtel", "7 Network"],
+        "sessions": ["Practice", "Qualifying", "The Top Ten Scrap", "The Great Race"],
+        "broadcast": ["Local rebroadcast", "Clip Studio"],
         "headline": "The mountain is coming — pack the esky",
-        "image": "assets/2026SCR7_TSV_RACE_PROJECT_453.jpg",
+        "image": "assets/event-mountain.jpg",
     },
     {
         "id": "adelaide-500-2026",
-        "name": "VALO Adelaide 500",
+        "name": "Street Fight Opener",
         "round": 1,
-        "venue": "Adelaide Street Circuit",
+        "venue": "Southern Street Circuit (fan)",
         "dates": "Feb 2026",
         "status": "complete",
         "sessions": ["Practice", "Qualifying", "Race 1", "Race 2"],
-        "broadcast": ["Kayo Sports", "Foxtel"],
+        "broadcast": ["Local rebroadcast", "Clip Studio"],
         "headline": "Street fight season opener",
-        "image": "assets/088-Feeney-EV06-26-MH7_6640.jpg",
+        "image": "assets/event-street.jpg",
     },
     {
         "id": "gold-coast-500-2026",
-        "name": "Boost Mobile Gold Coast 500",
+        "name": "Coastal Concrete 500",
         "round": 12,
-        "venue": "Surfers Paradise Street Circuit",
+        "venue": "Surf Street Circuit (fan)",
         "dates": "Oct 2026",
         "status": "upcoming",
         "sessions": ["Practice", "Qualifying", "Race 1", "Race 2"],
-        "broadcast": ["Kayo Sports", "Foxtel", "7plus"],
+        "broadcast": ["Local rebroadcast", "Clip Studio"],
         "headline": "Concrete walls and beach vibes",
-        "image": "assets/006-Waters-EV07-MH7_0034.webp",
+        "image": "assets/event-coast.jpg",
     },
 ]
 
@@ -116,7 +116,6 @@ def standings() -> list[dict]:
     data = _load_json("standings.json", None)
     if data and data.get("drivers"):
         return data["drivers"]
-    # fallback derived from drivers with mock points order
     base = list_drivers()
     pts = [1480, 1390, 1375, 1206, 1187, 1171, 1102, 1044, 990, 945]
     out = []
@@ -148,9 +147,10 @@ class RaceSimulator:
         random.shuffle(names)
         self.order = names
         event = get_event(self.event_id)
-        if event and "Bathurst" in event.get("name", ""):
+        name = (event or {}).get("name", "")
+        if "Mountain" in name:
             self.total_laps = 161
-        elif "Townsville" in (event or {}).get("name", ""):
+        elif "Street 500" in name or "Tropical Street" in name:
             self.total_laps = 88
         else:
             self.total_laps = random.choice([39, 48, 55, 70, 88])
@@ -165,7 +165,6 @@ class RaceSimulator:
         self.__post_init__()
 
     def next_moment(self) -> dict:
-        """Return a single race moment dict for the commentary engine."""
         self._tick += 1
         if self.session.lower().startswith("practice"):
             kind = random.choices(
@@ -178,11 +177,14 @@ class RaceSimulator:
                 weights=[4, 3, 2],
             )[0]
         else:
-            # race
             if self.lap == 0 and self._tick == 1:
                 kind = "green"
             elif self.lap >= self.total_laps - 1:
-                kind = random.choice(["last_lap", "chequered"] if self.lap >= self.total_laps else ["last_lap", "overtake"])
+                kind = random.choice(
+                    ["last_lap", "chequered"]
+                    if self.lap >= self.total_laps
+                    else ["last_lap", "overtake"]
+                )
             else:
                 kind = random.choices(
                     ["overtake", "leader", "contact", "safety_car", "pit", "fast_lap", "banter"],
@@ -194,7 +196,11 @@ class RaceSimulator:
         leader = self.order[0]
         second = self.order[1] if len(self.order) > 1 else leader
         attacker = random.choice(self.order[1:4]) if len(self.order) > 3 else second
-        defender = self.order[self.order.index(attacker) - 1] if attacker in self.order and self.order.index(attacker) > 0 else leader
+        defender = (
+            self.order[self.order.index(attacker) - 1]
+            if attacker in self.order and self.order.index(attacker) > 0
+            else leader
+        )
 
         if kind == "overtake" and attacker in self.order and defender in self.order:
             ai, di = self.order.index(attacker), self.order.index(defender)
