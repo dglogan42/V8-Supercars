@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>V8 Supercars · DAZZA Commentary</title>
+  <meta name="description" content="DAZZA bogan commentary for the Repco Supercars Championship — clip, share, rebroadcast." />
+  <meta name="theme-color" content="#e10600" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="V8 DAZZA" />
+  <meta name="application-name" content="V8 DAZZA" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="clip-studio/clip-studio.css" />
+</head>
+<body>
+  <div class="asphalt"></div>
+
+  <header class="header">
+    <div class="brand">
+      <div class="logo-mark">V8</div>
+      <div>
+        <h1>Supercars · DAZZA</h1>
+        <p class="tagline">Bogan commentary · Clip · Rebroadcast</p>
+      </div>
+    </div>
+    <div class="header-badges">
+      <span class="season-badge">2026</span>
+      <span class="live-pill" id="live-pill">OFF AIR</span>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <img id="hero-img" class="hero-img" src="assets/prebrief_townsville_2026_HERO_copy.jpg" alt="" />
+    <div class="hero-overlay">
+      <p class="hero-kicker" id="hero-kicker">Round 7 · Live</p>
+      <h2 id="hero-title">NTI Townsville 500</h2>
+      <p id="hero-sub">Reid Park Street Circuit · DAZZA on the mic</p>
+    </div>
+  </section>
+
+  <div class="dazza-banner">
+    <div class="dazza-avatar" aria-hidden="true">🎙️</div>
+    <div class="dazza-copy">
+      <strong>Darren “Dazza” McCrackin</strong>
+      <span>Full-send Aussie bogan. Yeah nah, she’ll be right.</span>
+    </div>
+    <button type="button" class="btn btn-burst" id="btn-dazza-burst">Call it!</button>
+  </div>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="panel">
+        <h2>🏁 Event</h2>
+        <select id="event-select" class="select" aria-label="Select event"></select>
+        <select id="session-select" class="select" aria-label="Session">
+          <option>Practice</option>
+          <option>Qualifying</option>
+          <option selected>Race 1</option>
+          <option>Race 2</option>
+        </select>
+        <div class="controls">
+          <button type="button" class="btn btn-start" id="btn-start">▶ Start DAZZA</button>
+          <button type="button" class="btn btn-stop" id="btn-stop" disabled>⏸ Pause</button>
+          <button type="button" class="btn btn-reset" id="btn-reset">↺ Reset</button>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="auto-scroll" checked />
+          Auto-scroll feed
+        </label>
+      </section>
+
+      <section class="panel tts-panel">
+        <h2>🔊 DAZZA Voice</h2>
+        <p class="panel-hint">Australian TTS · free Google voice · Clip Studio share</p>
+        <label class="toggle">
+          <input type="checkbox" id="tts-enabled" checked />
+          Speak commentary aloud
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="tts-server" checked />
+          Use server TTS (en-AU)
+        </label>
+        <button type="button" class="btn btn-ghost" id="btn-tts-test">🎤 Test DAZZA</button>
+      </section>
+
+      <section class="panel">
+        <h2>📺 Watch live</h2>
+        <div id="tv-links" class="link-list"></div>
+      </section>
+
+      <section class="panel rebroadcast-panel">
+        <h2>📡 Rebroadcast</h2>
+        <p class="panel-hint">Sports Clip Studio → Openrestream / OBS multistream</p>
+        <div id="rebroadcast-links" class="link-list"></div>
+        <a class="btn btn-ghost btn-block" href="http://127.0.0.1:8790" target="_blank" rel="noopener">Open Clip Studio server</a>
+      </section>
+
+      <section class="panel">
+        <h2>✂️ Clips</h2>
+        <p class="panel-hint">Tap ✂️ on any line to trim, download, share</p>
+        <div id="clip-library" class="clip-library"></div>
+      </section>
+    </aside>
+
+    <section class="main-col">
+      <section class="panel feed-panel">
+        <div class="feed-header">
+          <h2>🎙️ Live commentary</h2>
+          <span class="score-chip" id="score-chip">—</span>
+        </div>
+        <div id="commentary-feed" class="commentary-feed" aria-live="polite"></div>
+      </section>
+
+      <section class="panel">
+        <h2>📊 Championship standings</h2>
+        <div class="table-wrap">
+          <table class="standings">
+            <thead>
+              <tr><th>Pos</th><th>#</th><th>Driver</th><th>Team</th><th>Pts</th></tr>
+            </thead>
+            <tbody id="standings-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>🗓️ 2026 calendar</h2>
+        <div id="calendar-grid" class="calendar-grid"></div>
+      </section>
+
+      <section class="panel gallery-panel">
+        <h2>📸 Trackside assets</h2>
+        <div class="gallery" id="gallery">
+          <img src="assets/BrocFeeney_2026.webp" alt="Broc Feeney" loading="lazy" />
+          <img src="assets/006-Waters-EV07-MH7_0034.webp" alt="Cam Waters" loading="lazy" />
+          <img src="assets/088-Feeney-EV06-26-MH7_6640.jpg" alt="Feeney on track" loading="lazy" />
+          <img src="assets/888-Brown-EV06-26-KB1_9341.webp" alt="Will Brown" loading="lazy" />
+          <img src="assets/kostecki_ev07-26_MH7_4749-2.jpg" alt="Kostecki" loading="lazy" />
+          <img src="assets/2026SCR7_TSV_RACE_PROJECT_453.jpg" alt="Townsville race" loading="lazy" />
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="burst-overlay" class="burst-overlay" hidden>
+    <div class="burst-card">
+      <p class="burst-label">DAZZA</p>
+      <p id="burst-text" class="burst-text"></p>
+      <button type="button" class="btn btn-start" id="burst-clip">✂️ Clip this</button>
+      <button type="button" class="btn btn-ghost" id="burst-close">Close</button>
+    </div>
+  </div>
+
+  <div id="installPrompt" class="install-prompt" hidden>
+    <p data-install-text>Install V8 DAZZA on your phone for a full-screen app experience.</p>
+    <div class="install-actions">
+      <button type="button" class="btn btn-start" data-install>Install</button>
+      <button type="button" class="btn btn-ghost" data-dismiss>Not now</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Fan / spoof commentary app · Not affiliated with Supercars, Kayo, Foxtel, or 7plus.</p>
+    <p>DAZZA skill · Sports Clip Studio rebroadcast · PWA for iOS &amp; Android</p>
+  </footer>
+
+  <script src="clip-studio/clip-studio.js"></script>
+  <script src="clip-init.js"></script>
+  <script src="install.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

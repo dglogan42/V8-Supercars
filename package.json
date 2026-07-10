@@ -1,0 +1,12 @@
+{
+  "name": "v8-supercars-dazza",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "V8 Supercars PWA with DAZZA bogan commentary and Sports Clip Studio rebroadcast",
+  "scripts": {
+    "start": "python3 server.py",
+    "dev": "python3 server.py",
+    "clip-studio": "python3 clip-studio/clip-server.py"
+  }
+}

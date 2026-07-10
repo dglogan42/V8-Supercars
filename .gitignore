@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Node (if used locally)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Clip / media runtime
+clips_data/
+*.mp3
+*.wav
+*.m4a
+!static/assets/**
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs & temp
+*.log
+tmp/
+temp/
+.cache/
+
+# Local server / runtime state
+*.pid
+.coverage
+htmlcov/
+
+# Saved browser dumps (keep assets only if committed intentionally)
+# Uncomment to ignore the full Supercars.com page save:
+# 2026 Repco Supercars Championship _ Supercars.html
+# 2026 Repco Supercars Championship _ Supercars_files/

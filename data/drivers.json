@@ -1,0 +1,15 @@
+{
+  "season": 2026,
+  "drivers": [
+    {"name": "Broc Feeney", "number": 88, "team": "Red Bull Ampol Racing", "car": "Chevrolet Camaro"},
+    {"name": "Will Brown", "number": 888, "team": "Red Bull Ampol Racing", "car": "Chevrolet Camaro"},
+    {"name": "Cam Waters", "number": 6, "team": "Monster Castrol Racing", "car": "Ford Mustang GT"},
+    {"name": "Matthew Payne", "number": 19, "team": "Penrite Racing", "car": "Ford Mustang GT"},
+    {"name": "Brodie Kostecki", "number": 17, "team": "Shell V-Power Racing Team", "car": "Ford Mustang GT"},
+    {"name": "Kai Allen", "number": 26, "team": "Penrite Racing", "car": "Ford Mustang GT"},
+    {"name": "Chaz Mostert", "number": 25, "team": "Mobil1 Optus Racing", "car": "Toyota GR Supra"},
+    {"name": "Anton De Pasquale", "number": 11, "team": "Shell V-Power Racing Team", "car": "Ford Mustang GT"},
+    {"name": "Thomas Randle", "number": 55, "team": "Monster Castrol Racing", "car": "Ford Mustang GT"},
+    {"name": "David Reynolds", "number": 20, "team": "Tradie Beer Racing", "car": "Chevrolet Camaro"}
+  ]
+}

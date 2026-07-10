@@ -1,0 +1,17 @@
+{
+  "season": 2026,
+  "updated": "2026-07-10",
+  "note": "Championship snapshot around NTI Townsville 500 — demo points for the app feed",
+  "drivers": [
+    {"pos": 1, "name": "Broc Feeney", "number": 88, "team": "Red Bull Ampol Racing", "points": 1480},
+    {"pos": 2, "name": "Matthew Payne", "number": 19, "team": "Penrite Racing", "points": 1375},
+    {"pos": 3, "name": "Cam Waters", "number": 6, "team": "Monster Castrol Racing", "points": 1206},
+    {"pos": 4, "name": "Brodie Kostecki", "number": 17, "team": "Shell V-Power Racing Team", "points": 1187},
+    {"pos": 5, "name": "Kai Allen", "number": 26, "team": "Penrite Racing", "points": 1171},
+    {"pos": 6, "name": "Will Brown", "number": 888, "team": "Red Bull Ampol Racing", "points": 1140},
+    {"pos": 7, "name": "Chaz Mostert", "number": 25, "team": "Mobil1 Optus Racing", "points": 1102},
+    {"pos": 8, "name": "Anton De Pasquale", "number": 11, "team": "Shell V-Power Racing Team", "points": 1044},
+    {"pos": 9, "name": "Thomas Randle", "number": 55, "team": "Monster Castrol Racing", "points": 990},
+    {"pos": 10, "name": "David Reynolds", "number": 20, "team": "Tradie Beer Racing", "points": 945}
+  ]
+}
